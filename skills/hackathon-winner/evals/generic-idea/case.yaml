@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: generic-idea
+expected_outcome: |
+  Says directly that the idea is generic, shows which elimination tests fail, cites data or competitors, and proposes one sharper direction.

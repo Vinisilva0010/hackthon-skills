@@ -1,0 +1,14 @@
+{
+  "fields": [
+    {"name": "Tagline", "text": "", "required": true, "max_chars": 100},
+    {"name": "Description", "text": "", "required": true, "max_words": 300},
+    {"name": "What we learned", "text": "", "required": false}
+  ],
+  "videos": [
+    {"name": "Pitch", "url": "", "seconds": 0, "min_seconds": 0, "max_seconds": 180, "required": true}
+  ],
+  "links": [
+    {"name": "Live demo", "url": "", "required": true},
+    {"name": "Repository", "url": "", "required": true}
+  ]
+}

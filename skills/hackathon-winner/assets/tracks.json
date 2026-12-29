@@ -1,0 +1,16 @@
+{
+  "tracks": [
+    {
+      "name": "Example main track",
+      "prizes": [{"count": 1, "usd": 10000}, {"count": 4, "usd": 2500}],
+      "entries": 500,
+      "entries_source": "estimate from last edition"
+    },
+    {
+      "name": "Example sponsor track",
+      "prizes": [{"count": 5, "usd": 2000}],
+      "entries": 60,
+      "entries_source": "counter on the listing page"
+    }
+  ]
+}

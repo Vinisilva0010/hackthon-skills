@@ -1,0 +1,30 @@
+{
+  "weights": {
+    "problem_evidence": 20,
+    "specific_user": 15,
+    "technology_needed": 15,
+    "difference": 15,
+    "visible_result": 15,
+    "builder_advantage": 10,
+    "first_users": 10
+  },
+  "ideas": [
+    {
+      "name": "Example idea",
+      "sentence": "Product lets a specific user do the thing without the present cost, by the mechanism.",
+      "tests": {
+        "rules": true, "budget": true, "person": true, "today": true, "removal": true,
+        "demo": true, "reality": true, "retell": true, "harm": true
+      },
+      "scores": {
+        "problem_evidence": {"score": 4, "evidence": "https://example.com/report"},
+        "specific_user": {"score": 3, "evidence": "role named in the report"},
+        "technology_needed": {"score": 3, "evidence": "uses sponsor feature X"},
+        "difference": {"score": 3, "evidence": "five competitors compared in HACKATHON.md"},
+        "visible_result": {"score": 4, "evidence": "result on screen in 40 s"},
+        "builder_advantage": {"score": 3, "evidence": "two years in this field"},
+        "first_users": {"score": 4, "evidence": ""}
+      }
+    }
+  ]
+}

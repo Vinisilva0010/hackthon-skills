@@ -126,3 +126,16 @@ Read `references/after-the-deadline.md`. Keep the demo online during judging, pr
 ## How to reply
 
 Start with the conclusion in one to three sentences, then the reasons. Be direct about weak ideas and name the exact weakness and the change that would fix it. Do not praise by default. At the end of each phase give the gate result, passed or not and why, plus the next action.
+
+## Visual gate (non-negotiable)
+
+A correct mechanism behind a generic screen loses. Judges read the interface before the README.
+
+- Every build gets an explicit art direction before code: material/metaphor, palette with a job, heavy readable type, one signature visual mechanism, and a ban list (generic dark dashboard, neon, dark punk, plain cards).
+- The first screen must explain the product in 3 seconds: the tool itself first, a drawing/diagram that shows the mechanism, minimal text. If a stranger needs the pitch to understand the screen, the screen failed.
+- Before declaring done: open the real interface in a browser, screenshot desktop and mobile, look at them, fix layout. No screenshot reviewed, no "done".
+- One-command run on the builder's machine, never opening on an error screen.
+
+## Gold loop
+
+Read `references/gold.md` before Phase 2. After every contest, add gold and change the rule it implies, in the same PR. Searched advice is the floor; gold is the edge.
